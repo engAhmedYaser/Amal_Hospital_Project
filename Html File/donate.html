@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate | Amal Children's Hospital</title>
+  <!-- style sheet -->
+  <link rel="stylesheet" href="Css Files/style.css">
+</head>
+
+<body>
+
+  <!-- start of navbar section -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">Amal Hospital</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">About</a>
+      <a href="clinic.html">School Clinic</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="donate.html" class="active">Donate</a>
+      <a href="login.html">Login</a>
+      <a href="register.html" class="btn" id="rg">Register</a>
+    </div>
+  </nav>
+  
+  <!-- end of navbar section -->
+
+  <!-- start of main section -->
+
+  <main class="donate">
+    <div class="panel-wide">
+      <h1>Make A Donation</h1>
+      <hr>
+      <p>Design preview: no payment is processed</p>
+      <form class="form-donate">
+        <fieldset class="choices">
+          <legend>Choose an amount</legend>
+          <label><input type="radio" name="amount" value="50"><span>50 EGP</span></label>
+          <label><input type="radio" name="amount" value="100" checked><span>100 EGP</span></label>
+          <label><input type="radio" name="amount" value="500"><span>500 EGP</span></label>
+          <label><input type="radio" name="amount" value="other"><span>Other</span></label>
+        </fieldset><br>
+        <label>Other amount (EGP)<input type="number" name="custom" min="1"><br></label>
+        <label>Donation goes to
+          <select name="cause">
+            <option>Where it is needed most</option>
+            <option>Treatment</option>
+            <option>Medical equipment</option>
+            <option>Family support</option>
+          </select><br>
+        </label>
+        <label>Name<input type="text" name="name" placeholder=" Enter your Name" required><br></label>
+        <label>E-mail<input type="email" name="email" placeholder=" Enter your Email" required><br></label>
+        <button type="submit" class="btn">Donate</button>
+      </form>
+    </div>
+  </main>
+
+  <!-- end of main section -->
+  
+  <!-- start footer home Section -->
+
+    <footer class="footer-home">
+        <div class="footer-content">
+            <h2>Amal Children's Hospital</h2>
+            <p>A better life for a better future.</p>
+        </div>
+
+        <table class="footer-table">
+            <tr>
+                <th>Pages</th>
+                <th>Acount</th>
+                <th>Contact</th>
+            </tr>
+
+            <tr>
+                <td><a href="#index.html">Home</a></td>
+                <td><a href="#login.html">Login</a></td>
+                <td><a href="#">2033500394</a></td>
+            </tr>
+            <tr>
+                <td><a href="#clinic.html">School Clinic</a></td>
+                <td><a href="#register.html">Register</a></td>
+                <td><a href="#">Or32@Yahoo.com</a></td>
+            </tr>
+            <tr>
+                <td><a href="#donate.html">Donate</a></td>
+            </tr>
+           
+        </table>
+    </footer>
+
+    <!-- end footer home Section -->
+</body>
+
+</html>

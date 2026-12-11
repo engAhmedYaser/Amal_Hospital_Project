@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Amal Children's Hospital</title>
+  <!--style sheet-->
+  <link rel="stylesheet" href="Css Files/style.css">
+</head>
+<body>
+  <!-- <div class="demo-bar">Student demo project: not a real hospital. No data or money is collected.</div>
+  <nav class="navbar">
+    <a href="index.html" class="logo">Amal<span>Hospital</span></a>
+    <div class="nav-links"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="clinic.html">School Clinic</a><a href="index.html#contact">Contact</a><a href="donate.html">Donate</a><a href="login.html">Login</a><a href="register.html" class="btn">Register</a></div>
+  </nav> -->
+
+  <main class="donate">
+    <div class="panel-wide">
+      <h1>Create Account</h1>
+      <p class="sub">Join us and help our children</p>
+      <form class="form-donate" id="reg">
+        <label>Full name<input type="text" name="name" required></label>
+        <label>E-mail<input type="email" name="email" required></label>
+        <label>Phone<input type="tel" name="phone" required></label>
+        <label>Password<input type="password" id="pass" minlength="8"  required></label>
+        <label>Confirm password<input type="password" id="confirm"  required></label>
+        <button type="submit" class="btn ">Register</button>
+        <p class="message" id="msg" role="status"></p>
+        <p class="link">Already have an account? <a href="login.html">Login</a></p>
+      </form>
+    </div>
+  </main>
+  <script>
+  const form = document.getElementById('reg');
+  const msg = document.getElementById('msg');
+  const pass = document.getElementById('pass');
+  const confirm = document.getElementById('confirm');
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+
+    if (pass.value !== confirm.value) {
+      msg.textContent = 'Passwords do not match.';
+      msg.style.color = '#c0392b';
+      return;
+    }
+
+    msg.textContent = 'Password is correct. Redirecting...';
+    msg.style.color = '#117a65';
+
+    setTimeout(() => {
+      window.location.href = 'index.html';
+    }, 1500);
+  });
+</script>
+
+</body>
+</html>
